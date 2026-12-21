@@ -1,6 +1,6 @@
 {
   "name": "hyoo_notes",
-  "version": "0.0.1",
+  "version": "0.0.20261221164651",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_notes",
     "$hyoo",
@@ -250,9 +254,5 @@
     "$mol_array_lottery",
     "$mol_unit_money",
     "$mol_unit"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
